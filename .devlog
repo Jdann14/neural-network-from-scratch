@@ -1,3 +1,4 @@
 2024-05-07T21:31:07 optimize matrix operations
 2024-05-07T15:00:01 add model save and load
 2024-05-08T19:42:14 fix softmax numerical stability
+2024-05-08T09:08:40 fix memory usage in large batches
