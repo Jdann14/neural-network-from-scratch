@@ -3,3 +3,4 @@
 2024-05-08T19:42:14 fix softmax numerical stability
 2024-05-08T09:08:40 fix memory usage in large batches
 2024-05-10T19:37:48 fix dropout mask scaling
+2024-05-12T13:41:18 add learning rate decay
