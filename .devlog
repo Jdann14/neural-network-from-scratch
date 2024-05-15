@@ -7,3 +7,4 @@
 2024-05-13T11:31:42 fix memory usage in large batches
 2024-05-13T14:14:38 fix dropout mask scaling
 2024-05-14T21:47:16 add tanh activation tests
+2024-05-15T09:45:30 add training history plotting
