@@ -9,3 +9,4 @@
 2024-05-14T21:47:16 add tanh activation tests
 2024-05-15T09:45:30 add training history plotting
 2024-05-16T12:02:28 improve weight initialization
+2024-05-16T09:18:39 add training history plotting
