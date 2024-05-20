@@ -12,3 +12,4 @@
 2024-05-16T09:18:39 add training history plotting
 2024-05-17T21:58:23 fix softmax numerical stability
 2024-05-20T22:55:16 add learning rate decay
+2024-05-20T14:10:09 add gradient checking utility
