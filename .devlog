@@ -14,3 +14,4 @@
 2024-05-20T22:55:16 add learning rate decay
 2024-05-20T14:10:09 add gradient checking utility
 2024-05-21T19:11:10 add model save and load
+2024-05-23T17:02:34 fix gradient clipping in dense layer
