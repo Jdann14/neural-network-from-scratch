@@ -15,3 +15,4 @@
 2024-05-20T14:10:09 add gradient checking utility
 2024-05-21T19:11:10 add model save and load
 2024-05-23T17:02:34 fix gradient clipping in dense layer
+2024-05-24T21:03:47 fix memory usage in large batches
