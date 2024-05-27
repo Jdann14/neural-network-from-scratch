@@ -17,3 +17,4 @@
 2024-05-23T17:02:34 fix gradient clipping in dense layer
 2024-05-24T21:03:47 fix memory usage in large batches
 2024-05-24T16:33:57 improve weight initialization
+2024-05-27T14:33:10 optimize matrix operations
