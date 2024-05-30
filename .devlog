@@ -19,3 +19,4 @@
 2024-05-24T16:33:57 improve weight initialization
 2024-05-27T14:33:10 optimize matrix operations
 2024-05-28T19:14:22 fix softmax numerical stability
+2024-05-29T19:36:56 add training history plotting
