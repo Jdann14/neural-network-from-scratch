@@ -21,3 +21,4 @@
 2024-05-28T19:14:22 fix softmax numerical stability
 2024-05-29T19:36:56 add training history plotting
 2024-05-30T12:04:41 add gradient checking utility
+2024-05-31T20:48:31 improve batch processing speed
