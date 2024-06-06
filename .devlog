@@ -27,3 +27,4 @@
 2024-06-03T14:47:26 add model save and load
 2024-06-05T10:39:16 fix dropout mask scaling
 2024-06-05T22:38:09 fix dropout mask scaling
+2024-06-06T11:48:31 fix dropout mask scaling
