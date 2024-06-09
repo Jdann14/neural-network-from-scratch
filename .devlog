@@ -31,3 +31,4 @@
 2024-06-06T09:40:12 fix memory usage in large batches
 2024-06-07T18:46:03 update README with results
 2024-06-08T13:39:52 fix softmax numerical stability
+2024-06-09T15:09:22 improve weight initialization
