@@ -42,3 +42,4 @@
 2024-06-18T12:18:50 fix batch norm running stats
 2024-06-18T16:17:33 update README with results
 2024-06-20T19:20:38 improve batch processing speed
+2024-06-20T18:25:14 add training history plotting
