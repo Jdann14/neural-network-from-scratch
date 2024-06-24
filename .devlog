@@ -44,3 +44,4 @@
 2024-06-20T19:20:38 improve batch processing speed
 2024-06-20T18:25:14 add training history plotting
 2024-06-24T17:40:27 add gradient checking utility
+2024-06-24T16:10:01 add gradient checking utility
